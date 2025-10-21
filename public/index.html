@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Virtual Recitation</title>
+  <style>
+    body {
+      font-family: Arial;
+      text-align: center;
+      margin-top: 40px;
+    }
+    input, button {
+      padding: 10px;
+      font-size: 16px;
+      margin: 5px;
+    }
+    button {
+      background-color: #28a745;
+      color: white;
+      border: 3px solid black;
+      cursor: pointer;
+    }
+    #messages {
+      margin-top: 30px;
+      text-align: left;
+      display: inline-block;
+      max-width: 400px;
+    }
+  </style>
+</head>
+<body>
+  <h2>Virtual Recitation</h2>
+  <div id="nameSection">
+    <input id="nameInput" placeholder="Enter your name" />
+    <button id="joinBtn">Join</button>
+  </div>
+
+  <div id="recitation" style="display:none;">
+    <button id="raiseHandBtn">Raise Hand</button>
+    <div id="messages"></div>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
